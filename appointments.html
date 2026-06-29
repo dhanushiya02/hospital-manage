@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book an Appointment - HopeCare General Hospital</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container nav-container">
+            <div class="logo">Hope<span>Care</span></div>
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="departments.html">Departments</a>
+                <a href="#">Doctors</a>
+                <a href="contact.html">Contact</a>
+                <a href="appointment.html" class="btn active">Book Appointment</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero subpage-hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Schedule Your Visit</h1>
+                <p>Take control of your health today. Fill out our secure, real-time clinical booking schedule matrix below to confirm your slot with a specialized practitioner.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="appointment-section">
+        <div class="container appointment-wrapper">
+            
+            <div class="appointment-form-container">
+                <h2>Appointment Request Form</h2>
+                <p class="form-instructions">Please provide your verified details. Our patient portal systems will validate your request and automatically issue a confirmation code via SMS and email.</p>
+                
+                <form action="#" method="POST" class="main-appointment-form">
+                    
+                    <h3 class="form-section-title">1. Patient Information</h3>
+                    <div class="form-grid-2col">
+                        <div class="form-group">
+                            <label for="pt-name">Patient Full Name</label>
+                            <input type="text" id="pt-name" name="pt-name" placeholder="Johnathan Doe" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="pt-dob">Date of Birth</label>
+                            <input type="date" id="pt-dob" name="pt-dob" required>
+                        </div>
+                    </div>
+
+                    <div class="form-grid-2col">
+                        <div class="form-group">
+                            <label for="pt-email">Email Address</label>
+                            <input type="email" id="pt-email" name="pt-email" placeholder="johndoe@medical.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="pt-phone">Primary Contact Number</label>
+                            <input type="tel" id="pt-phone" name="pt-phone" placeholder="+1 (555) 000-0000" required>
+                        </div>
+                    </div>
+
+                    <h3 class="form-section-title">2. Department & Provider Mapping</h3>
+                    <div class="form-grid-2col">
+                        <div class="form-group">
+                            <label for="clinic-dept">Target Medical Department</label>
+                            <select id="clinic-dept" name="clinic-dept" required>
+                                <option value="" disabled selected>Choose clinical discipline...</option>
+                                <option value="cardiology">Cardiology & Vascular Medicine</option>
+                                <option value="neurology">Neurology & Neurosurgery</option>
+                                <option value="pediatrics">Comprehensive Pediatrics</option>
+                                <option value="orthopedics">Orthopedics & Sports Medicine</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="clinic-doc">Preferred Specialist (Optional)</label>
+                            <select id="clinic-doc" name="clinic-doc">
+                                <option value="any" selected>First Available Specialist</option>
+                                <option value="dr-jenkins">Dr. Sarah Jenkins (Cardiology)</option>
+                                <option value="dr-elian">Dr. James Elian (Neurosurgery)</option>
+                                <option value="dr-patel">Dr. Amira Patel (Pediatrics)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <h3 class="form-section-title">3. Scheduling Details</h3>
+                    <div class="form-grid-2col">
+                        <div class="form-group">
+                            <label for="app-date">Preferred Date</label>
+                            <input type="date" id="app-date" name="app-date" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="app-time">Preferred Time Window</label>
+                            <select id="app-time" name="app-time" required>
+                                <option value="" disabled selected>Select session window...</option>
+                                <option value="morning">Morning (8:00 AM - 12:00 PM)</option>
+                                <option value="midday">Midday (12:00 PM - 4:00 PM)</option>
+                                <option value="evening">Evening (4:00 PM - 8:00 PM)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="app-notes">Reason for Visit / Symptoms Brief (Optional)</label>
+                        <textarea id="app-notes" name="app-notes" rows="4" placeholder="Briefly describe the symptoms or nature of checkup requested..."></textarea>
+                    </div>
+
+                    <div class="form-checkbox-group">
+                        <input type="checkbox" id="pt-terms" name="pt-terms" required>
+                        <label for="pt-terms">I authorize HopeCare Hospital to handle my diagnostic records securely according to global HIPAA Privacy Framework regulations.</label>
+                    </div>
+
+                    <button type="submit" class="btn btn-block">Confirm Appointment Request</button>
+                </form>
+            </div>
+
+            <div class="appointment-sidebar">
+                <div class="sidebar-info-box alert-box">
+                    <h3>Immediate Assistance?</h3>
+                    <p>If you or a household dependent are experiencing acute pain, stroke tendencies, chest compression feelings, or severe breathing trauma, do not await a digital validation slot.</p>
+                    <a href="tel:+15550192834" class="sidebar-phone-link">+1 (555) 019-2834</a>
+                </div>
+
+                <div class="sidebar-info-box">
+                    <h3>Preparation Checklist</h3>
+                    <ul>
+                        <li>Bring a valid state insurance verification card.</li>
+                        <li>Arrive 15 minutes ahead of scheduled time blocks for base triage mapping.</li>
+                        <li>Compile a clear list of current chemical prescriptions or active medicine guidelines.</li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <h3 style="color:var(--white);">HopeCare</h3>
+                <p>HopeCare General Hospital is committed to delivering premium, comprehensive clinical assistance with modern equipment and compassionate care ethics.</p>
+                <div class="social-links">
+                    <a href="#" title="Facebook">FB</a>
+                    <a href="#" title="X (Twitter)">X</a>
+                    <a href="#" title="LinkedIn">LN</a>
+                    <a href="#" title="Instagram">IG</a>
+                </div>
+            </div>
+            
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="about.html">About Our Clinic</a></li>
+                    <li><a href="departments.html">Our Departments</a></li>
+                    <li><a href="#">Find a Physician</a></li>
+                    <li><a href="#">Patient Portals</a></li>
+                    <li><a href="#">Medical Careers</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Resources</h3>
+                <ul>
+                    <li><a href="#">Online Appointments</a></li>
+                    <li><a href="#">Emergency Protocols</a></li>
+                    <li><a href="#">Billing & Insurance</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Contact Address</h3>
+                <p>
+                    HopeCare Medical Tower<br>
+                    452 Wellness Boulevard,<br>
+                    Suite 100, New York, NY 10001
+                </p>
+                <p style="margin-top: 15px;">
+                    <strong>Phone:</strong> +1 (555) 019-2834<br>
+                    <strong>Email:</strong> contact@hopecarehospital.com
+                </p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 HopeCare General Hospital. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
